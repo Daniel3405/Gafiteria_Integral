@@ -26,21 +26,21 @@
 
 
 .fortalezas-grid {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 18px 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 80px 100px;
+    justify-content: center;
     align-items: center;
-    justify-items: center;
-    width: 120%;
+    width: 100%;
 }
 
 .fortaleza-grid {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 18px 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 80px 100px;
+    justify-content: center;
     align-items: center;
-    justify-items: center;
-    width: 150%;
+    width: 100%;
 }
 
 .fortaleza-item {
@@ -51,6 +51,7 @@
     align-items: center;
     text-align: center;
     gap: 10px;
+    flex-basis: 200px;
 }
 
 .fortaleza-item img {
