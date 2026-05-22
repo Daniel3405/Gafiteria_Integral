@@ -8,6 +8,7 @@ body {
 
 .fila {
     display: flex;
+    gap: 40px;
     margin-bottom: 20px;
     flex-wrap: wrap;
     justify-content: center;
@@ -24,9 +25,12 @@ h3 {
     overflow: visible;
 }
 
+.servicios-box,
 .info-box,
 .fortalezas-box,
-.trabajo-box {
+.trabajo-box,
+.contacto-box,
+.ubicacion-box {
     border-radius: 10px;
 }
 
@@ -49,7 +53,7 @@ h3 {
     text-align: center;
 }
 
-.footer-log img{
+.footer-logo img {
     display: block;
     max-width: 120px;
     height: auto;
