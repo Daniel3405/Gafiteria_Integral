@@ -1,6 +1,7 @@
 .fortalezas {
     max-width: 2700px;
-    width: 200%;
+    width: 100%;
+    width: flex;
     margin: 0 auto;
     border-radius: 60px;
     background: #ff6600;
@@ -30,7 +31,16 @@
     gap: 18px 8px;
     align-items: center;
     justify-items: center;
-    width: 100%;
+    width: 120%;
+}
+
+.fortaleza-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px 8px;
+    align-items: center;
+    justify-items: center;
+    width: 150%;
 }
 
 .fortaleza-item {
@@ -40,7 +50,7 @@
     flex-direction: column;
     align-items: center;
     text-align: center;
-    gap: 8px;
+    gap: 10px;
 }
 
 .fortaleza-item img {
