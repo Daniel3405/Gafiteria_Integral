@@ -1,34 +1,110 @@
-.trabajo-box {
-    border: 2px solid rgb(89, 0, 255);
-    background-color: rgb(246, 0, 0);
-    width: 3000px;
-    height: 100px;
-    display: inline-block;
-    margin: 30px;
+.trabajos {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    box-sizing: border-box;
 }
 
-.trabajo-box input {
-    display: none;
+.trabajos-titulo {
+    text-align: center;
+    margin-bottom: 30px;
 }
 
-.box-click5 {
+.trabajos-titulo h2 {
+    margin: 0;
+    font-size: 2rem;
+    color: #09153f;
+}
+
+.trabajos-titulo p {
+    margin: 10px 0 0;
+    color: #556987;
+    font-size: 0.95rem;
+}
+
+.tarjetas-trabajos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+}
+
+.tarjeta {
+    width: 320px;
+    background: #ffffff;
+    border: 1px solid #e8ecf3;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.tarjeta-body {
+    padding: 18px;
+}
+
+.tarjeta-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.tarjeta-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    color: #ffffff;
     display: flex;
     align-items: center;
     justify-content: center;
-    height: 100%;
 }
 
-.box-click5:hover {
-    background-color: sandybrown;
+.tarjeta-icon img {
+    width: 60%;
+    height: auto;
+    display: block;
 }
 
-.contenido {
-    max-height: 0;
-    overflow: hidden;
-    transition: 0.3s ease;
+.tarjeta-body h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #09153f;
 }
 
-.trabajo-box input:checked + .box-click5 + .contenido {
-    max-height: 120px;
-    margin-top: 10px;
+.tarjeta-body p {
+    margin: 0 0 16px;
+    color: #475569;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.tarjeta-meta p {
+    margin: 8px 0 0;
+    color: #556987;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+}
+
+.tarjeta-meta p::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: #f28c00;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.tarjeta-meta strong {
+    color: #09153f;
 }
