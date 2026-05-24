@@ -61,8 +61,8 @@
     filter: invert(1) brightness(2) saturate(0.8);
 }
 
-.fortaleza-item span {
-    color: rgba(255,255,255,0.95);
+.fortaleza-item p {
+    color: rgba(255, 255, 255, 0.95);
     font-size: 0.85rem;
     line-height: 1.25;
     display: block;
