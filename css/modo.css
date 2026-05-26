@@ -1,0 +1,49 @@
+/* Botón toggle */
+.toggle-modo {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 8px 12px;
+}
+
+/* Modo claro (por defecto) */
+html[data-tema='claro'] {
+    --bg: white;
+    --text: #000;
+    --bg-card: #f9f9f9;
+}
+
+/* Modo oscuro */
+html[data-tema='oscuro'] {
+    --bg: #1a1a1a;
+    --text: #fff;
+    --bg-card: #2d2d2d;
+}
+
+/* Aplicar variables */
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.header {
+    background-color: var(--bg);
+}
+
+.info-box,
+.tarjeta,
+.contacto-contenedor {
+    background-color: var(--bg-card);
+    color: var(--text);
+}
+
+html[data-tema='oscuro'] .header {
+    border-bottom-color: #444;
+}
+
+html[data-tema='oscuro'] .footer {
+    background-color: var(--bg-card);
+    border-top-color: #444;
+}
