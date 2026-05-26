@@ -1,4 +1,3 @@
-// Arreglo de objetos con materiales
 const materiales = [
     {
         id: 1,
@@ -26,17 +25,16 @@ const materiales = [
     }
 ];
 
-// Carrito
+
 let carrito = [];
 
-// Contenedores
 const contenedor = document.getElementById("contenedor-materiales");
 const buscador = document.getElementById("buscador");
 const listaCarrito = document.getElementById("lista-carrito");
 const total = document.getElementById("total");
 
 
-// FUNCION PARA MOSTRAR MATERIALES
+
 function mostrarMateriales(lista){
 
     contenedor.innerHTML = "";
@@ -66,7 +64,7 @@ function mostrarMateriales(lista){
 }
 
 
-// FUNCION PARA BOTONES
+
 function agregarEventosBotones(){
 
     const botones = document.querySelectorAll(".card button");
@@ -93,7 +91,7 @@ function agregarEventosBotones(){
 }
 
 
-// FUNCION PARA MOSTRAR CARRITO
+
 function mostrarCarrito(){
 
     listaCarrito.innerHTML = "";
@@ -120,7 +118,7 @@ function mostrarCarrito(){
     total.textContent = sumaTotal;
 
 
-    // BOTONES ELIMINAR
+
     const botonesEliminar = document.querySelectorAll(".eliminar-btn");
 
     botonesEliminar.forEach(boton => {
@@ -140,7 +138,6 @@ function mostrarCarrito(){
 }
 
 
-// FILTRO BUSCADOR
 buscador.addEventListener("input", () => {
 
     const texto = buscador.value.toLowerCase();
@@ -154,5 +151,5 @@ buscador.addEventListener("input", () => {
 });
 
 
-// INICIAR
+
 mostrarMateriales(materiales);

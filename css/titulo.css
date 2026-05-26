@@ -5,12 +5,13 @@
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    justify-content: space-between;
+    justify-content: normal;
     gap: 20px;
     padding: 20px 30px;
     box-sizing: border-box;
     background-color: #ffffff;
     border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+    position: relative;
 }
 
 .header-logo {
@@ -73,3 +74,46 @@
     background-color: #0b63ff;
     border-radius: 999px;
 }
+
+.menuh {
+
+    background: none;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    color: #000000;
+    padding: 0;
+    order: -1;
+    gap: 100;
+}
+
+@media (max-width: 4000px) {
+    .menuh {
+        display: block;
+        width: 40px;
+        margin: 0;
+    }
+
+    .nav-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: auto;
+        flex-direction: column;
+        background: white;
+        display: none;
+        border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+        z-index: 1000;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-menu a {
+        padding: 15px 20px;
+        border-bottom: 1px solid rgba(15, 23, 42, 0.05);
+    }
+}
+
+
