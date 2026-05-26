@@ -1,13 +1,16 @@
 .contacto-section {
-    background: white;
+    background: #646464;
     padding: 60px 20px;
-    margin: 50px 0;
+    margin: 100px auto;
+    border-radius: 30px;
+    max-width: 1500px;
+
 }
 
 .contacto-contenedor {
     max-width: 600px;
     margin: 0 auto;
-    background: white;
+    background: rgb(121, 120, 120);
     padding: 40px;
     border-radius: 12px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
