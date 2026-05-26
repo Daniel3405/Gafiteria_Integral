@@ -1,10 +1,16 @@
 .fortalezas {
-    max-width: 2700px;
+    max-width: 1500px;
     width: 100%;
-    width: flex;
-    margin: 0 auto;
-    border-radius: 60px;
+    margin: 80px auto;
+    border-radius: 30px;
     background: #ff6600;
+    padding: 60px 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
 }
 
 .fortalezas-titulo {
@@ -61,8 +67,8 @@
     filter: invert(1) brightness(2) saturate(0.8);
 }
 
-.fortaleza-item span {
-    color: rgba(255,255,255,0.95);
+.fortaleza-item p {
+    color: rgba(255, 255, 255, 0.95);
     font-size: 0.85rem;
     line-height: 1.25;
     display: block;
