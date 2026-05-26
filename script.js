@@ -3,22 +3,26 @@ const materiales = [
     {
         id: 1,
         nombre: "Tubo PVC",
-        precio: 5000
+        precio: 5000,
+        imagen: "imagenes/tubo-pvc.jpg"
     },
     {
         id: 2,
         nombre: "Llave de paso",
-        precio: 3500
+        precio: 3500,
+        imagen: "imagenes/llave-de-paso.jpg"
     },
     {
         id: 3,
         nombre: "Flexible",
-        precio: 2500
+        precio: 2500,
+        imagen: "imagenes/flexible.jpg"
     },
     {
         id: 4,
         nombre: "Codo PVC",
-        precio: 1500
+        precio: 1500,
+        imagen: "imagenes/codo-pvc.jpg"
     }
 ];
 
@@ -42,13 +46,17 @@ function mostrarMateriales(lista){
         const card = document.createElement("div");
         card.classList.add("card");
 
-        card.innerHTML = `
-            <h3>${material.nombre}</h3>
-            <p>Precio: $${material.precio}</p>
-            <button data-id="${material.id}">
-                Agregar
-            </button>
-        `;
+       card.innerHTML = `
+    <img src="${material.imagen}" alt="${material.nombre}">
+    
+    <h3>${material.nombre}</h3>
+
+    <p>Precio: $${material.precio}</p>
+
+    <button data-id="${material.id}">
+        Agregar
+    </button>
+`;
 
         contenedor.appendChild(card);
 
@@ -76,6 +84,7 @@ function agregarEventosBotones(){
             carrito.push(materialSeleccionado);
 
             mostrarCarrito();
+            document.querySelector(".carrito").focus();
 
         });
 
@@ -91,11 +100,16 @@ function mostrarCarrito(){
 
     let sumaTotal = 0;
 
-    carrito.forEach(material => {
+    carrito.forEach((material, index) => {
 
         const li = document.createElement("li");
 
-        li.textContent = `${material.nombre} - $${material.precio}`;
+        li.innerHTML = `
+            ${material.nombre} - $${material.precio}
+            <button class="eliminar-btn" data-index="${index}">
+                Eliminar
+            </button>
+        `;
 
         listaCarrito.appendChild(li);
 
@@ -104,6 +118,24 @@ function mostrarCarrito(){
     });
 
     total.textContent = sumaTotal;
+
+
+    // BOTONES ELIMINAR
+    const botonesEliminar = document.querySelectorAll(".eliminar-btn");
+
+    botonesEliminar.forEach(boton => {
+
+        boton.addEventListener("click", () => {
+
+            const indice = boton.dataset.index;
+
+            carrito.splice(indice, 1);
+
+            mostrarCarrito();
+
+        });
+
+    });
 
 }
 
