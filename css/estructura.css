@@ -160,3 +160,28 @@ h3 {
     font-size: 14px;
     color: #bdbdbd;
 }
+#contenedor-materiales{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card{
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 220px;
+    border-radius: 10px;
+}
+
+.card button{
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.carrito{
+    margin-top: 40px;
+}
