@@ -50,7 +50,7 @@ window.onload = () => {
                 mensajeExito.style.display = 'none';
             }, 3000);
 
-            // Limpiar formulario
+            
             formulario.reset();
             limpiarErrores();
         }
